@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Restaurace Zlatý Potok</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon" />
+
+    <meta name="description"
+        content="Restaurace Zlatý Potok: Denně čerstvá hotová jídla, minutky a nápojový lístek. Ideální zastávka pro oběd v Kounově u Rychnova nad Kněžnou." />
+    <meta name="author" content="Michal Prause" />
+    <meta name="robots" content="index, follow" />
+</head>
+
+<body id="noscroll">
+    <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+    <header>
+        <div class="logo">
+            <h1>Restaurace<br />Zlatý Potok</h1>
+            <div id="hamburger" class="hamburger" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">o nás</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="nabidka.html">Nabídka</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="pujcovna.html">Půjčovna</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="galerie.html">galerie</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="rozvoz.html">rozvoz</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="kontakt.html">kontakt</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+        class="injected-svg" data-src="https://cdn.hugeicons.com/icons/spoon-and-fork-stroke-rounded.svg?v=2.0"
+        xmlns:xlink="http://www.w3.org/1999/xlink" role="img" color="#eeb579">
+        <path
+            d="M18.4998 3.00195L15.0604 6.44129C14.4746 7.02708 14.4746 7.97683 15.0604 8.56261L15.7498 9.25195M21.9998 6.50195L18.5604 9.94129C17.9746 10.5271 17.0249 10.5271 16.4391 9.94129L15.7498 9.25195M15.7498 9.25195L3.99976 21.002"
+            stroke="#eeb579" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+        <path d="M20 4.99902L17.5 7.49902" stroke="#eeb579" stroke-width="1.5" stroke-linecap="round"
+            stroke-linejoin="round"></path>
+        <path
+            d="M7.98914 8.99011C6.79472 10.1845 5.15674 10.4831 3.66377 8.99011C2.17075 7.49709 1.38801 4.77783 2.58243 3.58341C3.77685 2.38899 6.49611 3.17172 7.98914 4.66475C9.48211 6.15772 9.18356 7.79569 7.98914 8.99011ZM7.98914 8.99011L20 21.001"
+            stroke="#eeb579" stroke-width="1.5" stroke-linecap="round"></path>
+        <path
+            d="M9.20542 2.39669C10.0923 2.13908 11.03 2.00098 12 2.00098C13.1517 2.00098 14.2579 2.19567 15.2876 2.55394M2.04937 11.001C2.01672 11.3299 2 11.6635 2 12.001C2 14.0328 2.60598 15.9231 3.64707 17.501M7.77267 21.0661C9.05671 21.6659 10.4892 22.001 12 22.001C13.5244 22.001 14.9691 21.6599 16.262 21.0499M20.3529 17.501C21.394 15.9231 22 14.0328 22 12.001C22 11.4228 21.9509 10.8561 21.8567 10.3048"
+            stroke="#eeb579" stroke-width="1.5" stroke-linecap="round"></path>
+    </svg>
+-->
+
+    <section class="hospoda">
+        <h2>Naše hospoda</h2>
+
+        <div>
+            <img src="zlaty potok.jpg" alt="" />
+
+            <p>
+                Vítejte v Restauraci Zlatý Potok
+                – tradiční české kuchyni s duší a rodinnou atmosférou. Nacházíme se v
+                malebném Kounově u Dobrušky, kousek od Rychnova nad Kněžnou, obklopeni
+                přírodou Orlických hor. U nás si pochutnáte na čerstvém denním menu s
+                poctivými hotovými jídly, které pro vás denně vaříme, a samozřejmě i
+                na oblíbených minutkách. K posezení láká venkovní zahrádka. Navíc máme
+                velký sál s kapacitou až 100 osob, ideální pro rodinné oslavy, svatby,
+                firemní akce a večírky. Nabízíme také ubytování a půjčovnu sportovního
+                vybavení pro vaše výlety. Těšíme se na vaši návštěvu!
+            </p>
+        </div>
+    </section>
+
+    <section>
+        <h2>otevírací doba</h2>
+
+        <table class="opening">
+            <tr>
+                <td>Po - Čt</td>
+                <td>11:00 - 22:00</td>
+            </tr>
+            <tr>
+                <td>Pá - So</td>
+                <td>11:00 - 00:00</td>
+            </tr>
+            <tr>
+                <td>Ne</td>
+                <td>11:00 - 22:00</td>
+            </tr>
+        </table>
+
+        <!-- <blockquote>*jídlo vám rádi uvaříme do 15:00 každý den</blockquote> -->
+
+        <blockquote>
+            *V kuchyni vaříme každý den do 15:00. <br>
+            Od 15:00 možnost studené kuchyně a 
+        </blockquote>
+        <a class="pizzaLink" href="nabidka.html#pizza">pizzy z naší nabídky</a>
+        
+
+    </section>
+
+    <section>
+        <h2>Otevírací doba zmrzliny</h2>
+
+        <table class="opening">
+            <tr>
+                <td>o prázdnínách</td>
+                <td>11:00&nbsp;-&nbsp;19:00</td>
+            </tr>
+            <tr>
+                <td>mimo prázdniny</td>
+                <td>11:00 - 18:00</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Kapacity hospody</h2>
+
+        <table>
+            <tr>
+                <td>Hospoda</td>
+                <td>50 osob</td>
+            </tr>
+            <tr>
+                <td>Zahrádka</td>
+                <td>30 osob</td>
+            </tr>
+            <tr>
+                <td>Sál</td>
+                <td>100 osob</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>náš sponzor</h2>
+
+        <img class="bernard" src="bernard_logo.png" alt="logo pivovaru bernard" />
+
+        <p>
+            Rodinný pivovar Bernard z Humpolce byl založen již v roce 1597 a od roku
+            1991 opět rodinně veden. Je známý poctivým vařením tradiční nefiltrované
+            a nepasterované piva. Dnes patří mezi přední nezávislé české pivovary,
+            místní i vyvážené do zahraničí.
+        </p>
+    </section>
+
+    <section>
+        <h2>Nabízíme tyto služby</h2>
+
+        <div class="services">
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-utensils-icon lucide-utensils">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                    <path d="M7 2v20" />
+                    <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+                </svg>
+                <p>Občerstvení</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-ice-cream-cone-icon lucide-ice-cream-cone">
+                    <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11" />
+                    <path d="M17 7A5 5 0 0 0 7 7" />
+                    <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4" />
+                </svg>
+                <p>Zmrzlina</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    class="lucide lucide-key-square-icon lucide-key-square">
+                    <path
+                        d="M12.4 2.7a2.5 2.5 0 0 1 3.4 0l5.5 5.5a2.5 2.5 0 0 1 0 3.4l-3.7 3.7a2.5 2.5 0 0 1-3.4 0L8.7 9.8a2.5 2.5 0 0 1 0-3.4z" />
+                    <path d="m14 7 3 3" />
+                    <path
+                        d="m9.4 10.6-6.814 6.814A2 2 0 0 0 2 18.828V21a1 1 0 0 0 1 1h3a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h1a1 1 0 0 0 1-1v-1a1 1 0 0 1 1-1h.172a2 2 0 0 0 1.414-.586l.814-.814" />
+                </svg>
+                <p>Půjčovna</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" x2="15" y1="22" y2="22" />
+                    <line x1="4" x2="14" y1="9" y2="9" />
+                    <path d="M14 22V4a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v18" />
+                    <path d="M14 13h2a2 2 0 0 1 2 2v2a2 2 0 0 0 2 2a2 2 0 0 0 2-2V9.83a2 2 0 0 0-.59-1.42L18 5" />
+                </svg>
+                <p>prodej PB lahví</p>
+            </div>
+            <div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" color="#eeb579"
+                    fill="none">
+                    <path
+                        d="M14.1468 17.7161C14.5276 17.6191 14.8277 17.2686 15.4279 16.5674L20.6144 10.5083C22.5236 8.27791 23.2538 5.16032 21.5179 2.53909C20.9426 1.67029 19.9814 1.97862 19.3802 2.57285L3.07422 18.6916C2.30859 19.4484 2.30859 20.6755 3.07422 21.4323C3.94222 22.2903 5.38535 22.1577 6.07852 21.1563C7.02528 19.7884 8.50705 16.2711 10.1582 15.6456C11.871 14.9968 12.4676 18.1437 14.1468 17.7161Z"
+                        stroke="#eeb579" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path>
+                </svg>
+                <p>Broušení nožů</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Půjčovna</h2>
+
+        <div class="seznam">
+            <h3>Půjčujeme:</h3>
+            <ul class="seznam">
+                <li>Zahradní techniku</li>
+                <li>Gril</li>
+                <li>Nářadí</li>
+                <li>Rakev na auto</li>
+                <li>Skákací hrady</li>
+            </ul>
+        </div>
+
+        <p>
+            Podívejte se na náš
+            <a href="https://www.facebook.com/profile.php?id=100067562242352" target="_blank">Facebook</a>
+            nebo nám zavolejte na &nbsp;
+            <a href="tel:+420737114601"> + 420 737 114 601</a>
+        </p>
+    </section>
+
+    <!--
+    <div class="menu" href="" onclick="nabidka()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="lucide lucide-hand-platter-icon lucide-hand-platter">
+            <path d="M12 3V2" />
+            <path
+                d="m15.4 17.4 3.2-2.8a2 2 0 1 1 2.8 2.9l-3.6 3.3c-.7.8-1.7 1.2-2.8 1.2h-4c-1.1 0-2.1-.4-2.8-1.2l-1.302-1.464A1 1 0 0 0 6.151 19H5" />
+            <path d="M2 14h12a2 2 0 0 1 0 4h-2" />
+            <path d="M4 10h16" />
+            <path d="M5 10a7 7 0 0 1 14 0" />
+            <path d="M5 14v6a1 1 0 0 1-1 1H2" />
+        </svg>
+    </div>
+
+
+    <div class="nabidka" id="nabidka">
+        <h2>Týdenní nabídka</h2>
+
+        <table>
+            <tr>
+                <th>den</th>
+                <th>číslo</th>
+                <th>menu</th>
+            </tr>
+            <tr>
+                <td rowspan="2">Po</td>
+                <td>1</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Út</td>
+                <td>1</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td rowspan="2">St</td>
+                <td>1</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Čt</td>
+                <td>1</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Pá</td>
+                <td>1</td>
+                <td>nevim</td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>nevim</td>
+            </tr>
+        </table>
+    </div>
+    
+    -->
+
+    <footer>
+        <h2>Kontakty</h2>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-user-icon lucide-user">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+            </svg>
+            Ondřej "Stejk" Kopecký
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+            </svg>
+            <a href="tel:+420739057531">+420 739 057 531</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+            </svg>
+            <a href="mailto:hotelzlatypotok@seznam.cz">hotelzlatypotok@seznam.cz</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+            </svg>
+            <a
+                href="https://www.google.com/maps/place/Zlat%C3%BD+potok/@50.2978107,16.2548792,619m/data=!3m1!1e3!4m6!3m5!1s0x470e73e31ab6c305:0x37938dc0efec4849!8m2!3d50.2988677!4d16.2579979!16s%2Fg%2F1td16kfr?entry=ttu&g_ep=EgoyMDI1MDkwNy4wIKXMDSoASAFQAw%3D%3D">
+                Kounov 33, 517 92</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10h.01" />
+                <path d="M12 14h.01" />
+                <path d="M12 6h.01" />
+                <path d="M16 10h.01" />
+                <path d="M16 14h.01" />
+                <path d="M16 6h.01" />
+                <path d="M8 10h.01" />
+                <path d="M8 14h.01" />
+                <path d="M8 6h.01" />
+                <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" />
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+            </svg>
+            IČO: 72930349
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("nav");
+            let overlay = document.getElementById("overlay");
+            let noscroll = document.getElementById("noscroll");
+            let hamburger = document.getElementById("hamburger");
+
+            if (menu.classList.contains("show")) {
+                menu.classList.remove("show");
+                overlay.classList.remove("show");
+                noscroll.classList.remove("show");
+                hamburger.classList.remove("show");
+            } else {
+                menu.classList.add("show");
+                overlay.classList.add("show");
+                noscroll.classList.add("show");
+                hamburger.classList.add("show");
+            }
+        }
+
+        function nabidka() {
+            let overlay = document.getElementById("overlay");
+            let nabidka = document.getElementById("nabidka");
+            let noscroll = document.getElementById("noscroll");
+
+            if (nabidka.classList.contains("show")) {
+                nabidka.classList.remove("show");
+                overlay.classList.remove("show");
+                noscroll.classList.remove("show");
+            } else {
+                noscroll.classList.add("show");
+                nabidka.classList.add("show");
+                overlay.classList.add("show");
+            }
+        }
+
+        function closeAll() {
+            document.getElementById("nav").classList.remove("show");
+            document.getElementById("overlay").classList.remove("show");
+            document.getElementById("noscroll").classList.remove("show");
+            document.getElementById("hamburger").classList.remove("show");
+        }
+    </script>
+</body>
+
+</html>

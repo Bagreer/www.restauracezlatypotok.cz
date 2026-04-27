@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="cs">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurace Zlatý Potok</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+
+    <meta name="description"
+    content="Restaurace Zlatý Potok: Denně čerstvá hotová jídla, minutky a nápojový lístek. Ideální zastávka pro oběd v Kounově u Rychnova nad Kněžnou.">
+    <meta name="author" content="Michal Prause">
+    <meta name="robots" content="index, follow">
+</head>
+
+<body id="noscroll">
+
+    <div class="overlay" id="overlay" onclick="closeAll()"></div>
+
+    <header>
+        <div class="logo">
+            <h1>Restaurace<br>Zlatý Potok</h1>
+            <div id="hamburger" class="hamburger" onclick="toggleMenu()">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+
+        <nav id="nav">
+            <ul>
+                <li><a href="index.html">o nás</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="nabidka.html">Nabídka</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="pujcovna.html">Půjčovna</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="galerie.html">galerie</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="rozvoz.html">rozvoz</a></li>
+
+                <li>
+                    <div class="line"></div>
+                </li>
+
+                <li><a href="kontakt.html">kontakt</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <section>
+
+        <h2>otevírací doba</h2>
+
+        <table class="opening">
+            <tr>
+                <td>Po - Čt</td>
+                <td>11:00 - 22:00</td>
+            </tr>
+            <tr>
+                <td>Pá - So</td>
+                <td>11:00 - 00:00</td>
+            </tr>
+            <tr>
+                <td>Ne</td>
+                <td>11:00 - 22:00</td>
+            </tr>
+        </table>
+
+        <blockquote>*jídlo vám rádi uvaříme do 15:00 každý den</blockquote>
+
+    </section>
+
+    <section>
+        <h2>Otevírací doba zmrzliny</h2>
+
+        <table class="opening">
+            <tr>
+                <td>o prázdnínách</td>
+                <td>11:00&nbsp;-&nbsp;19:00</td>
+            </tr>
+            <tr>
+                <td>mimo prázdniny</td>
+                <td>11:00 - 18:00</td>
+            </tr>
+        </table>
+
+        <blockquote>*máme otevřeno každý den</blockquote>
+
+    </section>
+
+    <section class="kontakty">
+        <h2>Kontakty</h2>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-user-icon lucide-user">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+            </svg>
+            Ondřej "Stejk" Kopecký
+        </p>
+
+        <p>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+            </svg>
+            <a href="tel:+420739057531">+420 739 057 531</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+            </svg>
+            <a href="mailto:hotelzlatypotok@seznam.cz">hotelzlatypotok@seznam.cz</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+            </svg>
+            <a
+                href="https://www.google.com/maps/place/Zlat%C3%BD+potok/@50.2978107,16.2548792,619m/data=!3m1!1e3!4m6!3m5!1s0x470e73e31ab6c305:0x37938dc0efec4849!8m2!3d50.2988677!4d16.2579979!16s%2Fg%2F1td16kfr?entry=ttu&g_ep=EgoyMDI1MDkwNy4wIKXMDSoASAFQAw%3D%3D">
+                Kounov 33, 517 92</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10h.01" />
+                <path d="M12 14h.01" />
+                <path d="M12 6h.01" />
+                <path d="M16 10h.01" />
+                <path d="M16 14h.01" />
+                <path d="M16 6h.01" />
+                <path d="M8 10h.01" />
+                <path d="M8 14h.01" />
+                <path d="M8 6h.01" />
+                <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" />
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+            </svg>
+            IČO:
+            72930349
+        </p>
+    </section>
+
+    <footer>
+        <h2>Kontakty</h2>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                class="lucide lucide-user-icon lucide-user">
+                <path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+            </svg>
+            Ondřej "Stejk" Kopecký
+        </p>
+
+        <p>
+
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384" />
+            </svg>
+            <a href="tel:+420739057531">+420 739 057 531</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                <rect x="2" y="4" width="20" height="16" rx="2" />
+            </svg>
+            <a href="mailto:hotelzlatypotok@seznam.cz">hotelzlatypotok@seznam.cz</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path
+                    d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" />
+                <circle cx="12" cy="10" r="3" />
+            </svg>
+            <a
+                href="https://www.google.com/maps/place/Zlat%C3%BD+potok/@50.2978107,16.2548792,619m/data=!3m1!1e3!4m6!3m5!1s0x470e73e31ab6c305:0x37938dc0efec4849!8m2!3d50.2988677!4d16.2579979!16s%2Fg%2F1td16kfr?entry=ttu&g_ep=EgoyMDI1MDkwNy4wIKXMDSoASAFQAw%3D%3D">
+                Kounov 33, 517 92</a>
+        </p>
+
+        <p>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 10h.01" />
+                <path d="M12 14h.01" />
+                <path d="M12 6h.01" />
+                <path d="M16 10h.01" />
+                <path d="M16 14h.01" />
+                <path d="M16 6h.01" />
+                <path d="M8 10h.01" />
+                <path d="M8 14h.01" />
+                <path d="M8 6h.01" />
+                <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" />
+                <rect x="4" y="2" width="16" height="20" rx="2" />
+            </svg>
+            IČO:
+            72930349
+        </p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            let menu = document.getElementById("nav");
+            let overlay = document.getElementById("overlay");
+            let noscroll = document.getElementById("noscroll");
+            let hamburger = document.getElementById("hamburger");
+
+            if (menu.classList.contains("show")) {
+                menu.classList.remove("show");
+                overlay.classList.remove("show");
+                noscroll.classList.remove("show");
+                hamburger.classList.remove("show");
+            } else {
+                menu.classList.add("show");
+                overlay.classList.add("show");
+                noscroll.classList.add("show");
+                hamburger.classList.add("show");
+            }
+        }
+
+        function nabidka() {
+            let overlay = document.getElementById("overlay");
+            let nabidka = document.getElementById("nabidka");
+            let noscroll = document.getElementById("noscroll");
+
+
+            if (nabidka.classList.contains("show")) {
+                nabidka.classList.remove("show");
+                overlay.classList.remove("show");
+                noscroll.classList.remove("show");
+            } else {
+                noscroll.classList.add("show");
+                nabidka.classList.add("show");
+                overlay.classList.add("show");
+            }
+        }
+
+        function closeAll() {
+            document.getElementById("nav").classList.remove("show");
+            document.getElementById("overlay").classList.remove("show");
+            document.getElementById("noscroll").classList.remove("show");
+            document.getElementById("hamburger").classList.remove("show");
+        }
+
+    </script>
+
+</body>
+
+</html>
